@@ -1,0 +1,6 @@
+{
+  "name": "AlExpressVE",
+  "description": "Ecosistema comercial venezolano AlExpressVE: aplicación para compradores con verificación KYC, panel independiente para comercios y consola central administrativa.",
+  "requestFramePermissions": ["geolocation", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
